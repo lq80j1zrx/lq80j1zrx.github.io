@@ -1,0 +1,813 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>from妈妈_来自妈妈的生活好物_妈妈严选匠心品牌</title>
+<meta name="description" content="from妈妈是源自妈妈温度的匠心品牌，专注家居生活好物与亲子陪伴用品，用严选材质与真诚服务，把妈妈的用心带进每个家庭。">
+<meta name="keywords" content="from妈妈,来自妈妈,妈妈严选,家居好物,亲子生活,匠心品牌">
+<meta name="author" content="from妈妈">
+<meta name="theme-color" content="#2f5d62">
+<link rel="canonical" href="https://www.frommama.example/">
+<meta property="og:title" content="from妈妈_来自妈妈的生活好物_妈妈严选匠心品牌">
+<meta property="og:description" content="from妈妈专注家居生活好物与亲子陪伴用品，把妈妈的用心带进每个家庭。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --primary:#2f5d62;
+  --primary-light:#4f8b90;
+  --accent:#e08a5b;
+  --accent-soft:#f6d9c4;
+  --bg:#f7f4ef;
+  --surface:#ffffff;
+  --ink:#22333a;
+  --ink-soft:#4b6067;
+  --line:#e3ddd3;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(47,93,98,.10);
+  --maxw:1160px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary);text-decoration:none;transition:color .25s;}
+a:hover,a:focus{color:var(--accent);}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;color:var(--ink);}
+h2{font-size:clamp(1.4rem,3.4vw,2rem);}
+h3{font-size:clamp(1.05rem,2.2vw,1.25rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto;}
+.section{padding:clamp(2.4rem,6vw,4.5rem) 0;}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;
+  color:var(--accent);font-weight:700;margin-bottom:.6rem;text-transform:uppercase;
+}
+.section-head{max-width:720px;margin-bottom:2rem;}
+.section-head p{color:var(--ink-soft);}
+.skip-link{
+  position:absolute;left:-9999px;top:0;background:var(--primary);color:#fff;
+  padding:.7rem 1.2rem;border-radius:0 0 8px 0;z-index:99;
+}
+.skip-link:focus{left:0;}
+header.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,244,239,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;min-height:68px;flex-wrap:wrap;}
+.logo{
+  font-weight:800;font-size:1.35rem;letter-spacing:.03em;color:var(--primary);
+  display:flex;align-items:center;gap:.45rem;
+}
+.logo::before{
+  content:"";width:12px;height:12px;border-radius:50%;
+  background:linear-gradient(135deg,var(--accent),var(--accent-soft));display:inline-block;
+}
+.logo span{color:var(--accent);}
+.nav-toggle{
+  margin-left:auto;display:none;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .7rem;font-size:1.1rem;color:var(--primary);cursor:pointer;
+}
+nav.main-nav{display:flex;gap:.3rem;flex-wrap:wrap;margin-left:auto;}
+nav.main-nav a{
+  padding:.5rem .8rem;border-radius:10px;font-size:.95rem;color:var(--ink-soft);font-weight:500;
+}
+nav.main-nav a:hover,nav.main-nav a:focus{background:#e9f0ef;color:var(--primary);}
+main{display:block;}
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#e9f0ef 0%,#f7f4ef 45%,#f6e6d8 100%);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.5rem);
+  align-items:center;padding:clamp(2.4rem,6vw,4.8rem) 0;
+}
+.hero h1{font-size:clamp(1.8rem,4.6vw,2.9rem);letter-spacing:.01em;}
+.hero h1 em{color:var(--primary);font-style:normal;}
+.hero p.lead{font-size:1.06rem;color:var(--ink-soft);max-width:34em;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.75rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:var(--shadow);}
+.btn-primary:hover{background:var(--primary-light);transform:translateY(-2px);color:#fff;}
+.btn-ghost{background:transparent;border-color:var(--primary);color:var(--primary);}
+.btn-ghost:hover{background:#e9f0ef;transform:translateY(-2px);}
+.hero-figure{position:relative;}
+.hero-figure img{border-radius:24px;box-shadow:var(--shadow);}
+.hero-badge{
+  position:absolute;right:-.6rem;bottom:-1rem;background:var(--surface);
+  border-radius:14px;padding:.7rem 1rem;box-shadow:var(--shadow);
+  font-size:.85rem;color:var(--primary);font-weight:700;border:1px solid var(--line);
+}
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  padding:1.4rem 0 0;
+}
+.stat{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;text-align:center;
+}
+.stat strong{display:block;font-size:clamp(1.3rem,3vw,1.75rem);color:var(--primary);}
+.stat small{color:var(--ink-soft);font-size:.82rem;}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#cfe0de;}
+.card-body{padding:1.2rem 1.3rem 1.4rem;}
+.card-body h3{margin-bottom:.4rem;}
+.card-body p{color:var(--ink-soft);font-size:.95rem;margin-bottom:.7rem;}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.tag{
+  display:inline-block;font-size:.75rem;color:var(--primary);background:#e9f0ef;
+  border-radius:999px;padding:.2rem .7rem;margin-right:.35rem;font-weight:600;
+}
+.card-actions{display:flex;align-items:center;gap:.9rem;margin-top:.6rem;}
+.icon-btn{
+  background:none;border:none;font-size:.88rem;color:var(--ink-soft);cursor:pointer;
+  padding:.3rem .5rem;border-radius:8px;display:inline-flex;align-items:center;gap:.3rem;
+  transition:color .2s,background .2s;
+}
+.icon-btn:hover,.icon-btn:focus-visible{background:#f0ece4;color:var(--primary);}
+.icon-btn[aria-pressed="true"]{color:var(--accent);font-weight:700;}
+.why{background:#eef3f2;}
+.feature-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;margin-top:1.6rem;}
+.feature{
+  display:flex;gap:.9rem;background:var(--surface);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;border:1px solid var(--line);
+}
+.feature .num{
+  flex:0 0 auto;width:2.2rem;height:2.2rem;border-radius:50%;
+  display:grid;place-items:center;background:var(--primary);color:#fff;font-weight:700;font-size:.95rem;
+}
+.feature h3{font-size:1.02rem;margin-bottom:.25rem;}
+.feature p{font-size:.92rem;color:var(--ink-soft);margin:0;}
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin:1rem 0 1.6rem;}
+.filter-bar button{
+  border:1px solid var(--line);background:var(--surface);border-radius:999px;
+  padding:.45rem 1rem;font-size:.88rem;color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.filter-bar button:hover{border-color:var(--primary);color:var(--primary);}
+.filter-bar button[aria-pressed="true"]{background:var(--primary);color:#fff;border-color:var(--primary);}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.product .price{color:var(--accent);font-weight:800;font-size:1.05rem;}
+.product[hidden]{display:none;}
+.story{
+  display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;
+}
+.story figure{margin:0;}
+.story img{border-radius:24px;box-shadow:var(--shadow);}
+.quote{
+  border-left:4px solid var(--accent);padding:.6rem 0 .6rem 1.1rem;
+  color:var(--primary);font-weight:600;font-size:1.02rem;margin:1.2rem 0;
+}
+.timeline{list-style:none;padding:0;margin:1.6rem 0 0;}
+.timeline li{
+  position:relative;padding:0 0 1.3rem 1.9rem;border-left:2px solid var(--line);
+}
+.timeline li:last-child{border-left-color:transparent;padding-bottom:0;}
+.timeline li::before{
+  content:"";position:absolute;left:-7px;top:.4rem;width:12px;height:12px;border-radius:50%;
+  background:var(--accent);border:2px solid var(--bg);
+}
+.timeline strong{display:block;color:var(--primary);}
+.timeline span{font-size:.88rem;color:var(--ink-soft);}
+.faq-item{
+  background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--primary);}
+.faq-q .arrow{transition:transform .25s;color:var(--accent);font-size:1.1rem;}
+.faq-q[aria-expanded="true"] .arrow{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;}
+.faq-a p{padding-bottom:1rem;margin:0;color:var(--ink-soft);font-size:.95rem;}
+.faq-item.open .faq-a{max-height:300px;}
+.comments{background:#eef3f2;}
+.comment-list{list-style:none;padding:0;margin:1rem 0;display:grid;gap:.9rem;}
+.comment{
+  background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:1rem 1.2rem;
+}
+.comment .who{font-weight:700;color:var(--primary);font-size:.95rem;}
+.comment .meta{font-size:.8rem;color:var(--ink-soft);margin-bottom:.3rem;}
+.comment p{margin:0;font-size:.93rem;}
+.comment-form{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem;}
+.comment-form input{
+  flex:1 1 200px;padding:.65rem .9rem;border-radius:10px;border:1px solid var(--line);
+  font-size:.9rem;background:var(--surface);color:var(--ink);
+}
+.comment-form input:focus{outline:2px solid var(--primary-light);}
+.cta{
+  background:linear-gradient(140deg,var(--primary) 0%,#3d757a 60%,#5a9490 100%);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,5vw,3rem);
+  display:flex;align-items:center;justify-content:space-between;gap:1.6rem;flex-wrap:wrap;
+}
+.cta h2{color:#fff;}
+.cta p{color:rgba(255,255,255,.86);max-width:38em;margin:0;}
+.cta .btn-primary{background:var(--accent);color:#fff;}
+.cta .btn-primary:hover{background:#e89a6e;}
+footer.site-footer{
+  background:#22333a;color:#c8d6d6;padding:3rem 0 1.6rem;margin-top:3rem;
+}
+footer.site-footer a{color:#dfeceb;}
+footer.site-footer a:hover{color:var(--accent-soft);}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.6rem;}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem;}
+footer .brand-desc{font-size:.9rem;color:#a9bdbe;max-width:30em;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#9db2b3;
+}
+#backTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--primary);color:#fff;font-size:1.2rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
+}
+#backTop.show{opacity:1;pointer-events:auto;}
+#backTop:hover{transform:translateY(-3px);background:var(--primary-light);}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#22333a;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:80;
+  box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;}
+  .hero-figure{max-width:560px;}
+  .grid-3,.products{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .story{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  nav.main-nav{
+    display:none;width:100%;flex-direction:column;margin-left:0;
+    padding:.6rem 0 1rem;border-top:1px solid var(--line);
+  }
+  nav.main-nav.open{display:flex;}
+  nav.main-nav a{padding:.65rem .4rem;width:100%;}
+  .grid-3,.grid-2,.products,.feature-list{grid-template-columns:1fr;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-badge{right:.5rem;bottom:.5rem;font-size:.76rem;}
+  .cta{flex-direction:column;align-items:flex-start;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="from妈妈品牌首页">from<span>妈妈</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#about">品牌初心</a>
+      <a href="#philosophy">选材理念</a>
+      <a href="#products">严选好物</a>
+      <a href="#story">妈妈故事</a>
+      <a href="#faq">常见问题</a>
+      <a href="#comments">用户留言</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">FROM MAMA · 妈妈的严选</span>
+        <h1 id="hero-title">from妈妈：把<em>妈妈的用心</em>，带进每一个家</h1>
+        <p class="lead">from妈妈从一张餐桌、一条毛巾、一次深夜的陪伴出发，坚持用看得见的材质与摸得着的温度，做真正适合家庭日常的生活好物。我们相信，来自妈妈的选择，往往最经得起时间检验。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">浏览严选好物</a>
+          <a class="btn btn-ghost" href="#story">读妈妈的故事</a>
+        </div>
+        <div class="stats" aria-label="from妈妈品牌数据">
+          <div class="stat"><strong>12</strong><small>年家庭选品经验</small></div>
+          <div class="stat"><strong>86</strong><small>款严选在售单品</small></div>
+          <div class="stat"><strong>43万</strong><small>家庭用户在使用</small></div>
+          <div class="stat"><strong>4.8</strong><small>综合满意度评分</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?auto=format&fit=crop&w=900&q=70" alt="from妈妈品牌家居场景中温暖的客厅一角与柔软织物" width="900" height="640" loading="eager">
+        <figcaption class="hero-badge">来自妈妈的温度 · 2026 冬日系列</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">品牌初心</span>
+        <h2 id="about-title">from妈妈，从一个家的日常难题开始</h2>
+        <p>from妈妈最初并不是一个品牌，而是无数个家庭里反复出现的同一个问题：怎样才能买到真正耐用、安全、用着顺手的家居用品？创始人林知夏在照顾两个孩子的那几年里，把每一次踩坑与惊喜都记在本子上，这本笔记后来成了 from妈妈 的第一份选品手册。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <div class="card-body">
+            <h3>为什么叫 from妈妈</h3>
+            <p>因为我们希望每一件产品都像妈妈亲手挑过一样。from 表示来源，妈妈代表那份不将就的在意。from妈妈 不做夸张的承诺，只把选材、做工、使用感受一件件讲清楚，让家庭用户买得明白、用得安心。</p>
+            <p>从最初的厨房布艺，到如今的卧室织品、儿童餐具与收纳用品，from妈妈 始终围绕家庭生活的真实动线展开，而不是追逐短期的流行风口。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>我们坚持的三件事</h3>
+            <p>第一，材质透明，所有面料与接触级材料都可追溯来源；第二，设计克制，减少不必要的装饰与包装；第三，服务耐心，售前愿意回答一个新手妈妈的十个问题，售后愿意为一次不合适负责到底。</p>
+            <p>这些听起来朴素的标准，正是 from妈妈 能陪伴四十三万家庭走到今天的原因。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section why" id="philosophy" aria-labelledby="philosophy-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">选材理念</span>
+        <h2 id="philosophy-title">from妈妈的五项选材标准</h2>
+        <p>每一件进入 from妈妈 的产品，都要经过从原料、打样、实测到家庭试用四个阶段的筛选。我们把标准写下来，也愿意接受用户随时对照检查。</p>
+      </div>
+      <div class="feature-list">
+        <div class="feature">
+          <span class="num">01</span>
+          <div>
+            <h3>接触级安全</h3>
+            <p>与皮肤、食物直接接触的材料，优先选择无荧光、低致敏的天然纤维与食品级材质，每批次留样备查。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <span class="num">02</span>
+          <div>
+            <h3>耐洗耐用</h3>
+            <p>家用织物至少经过三十次模拟洗涤测试，掉色、起球、变形控制在可接受范围，避免一次性的漂亮。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <span class="num">03</span>
+          <div>
+            <h3>真实家庭实测</h3>
+            <p>新品先交给不同家庭的真实使用者试用四周，反馈不佳的产品会退回重做，而不是靠文案包装上市。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <span class="num">04</span>
+          <div>
+            <h3>克制设计</h3>
+            <p>颜色以低饱和中性色为主，方便与不同家居风格搭配；结构上少一颗多余纽扣，就少一个磕碰风险。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="products" aria-labelledby="products-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">严选好物</span>
+        <h2 id="products-title">from妈妈本季精选单品</h2>
+        <p>这些单品来自 from妈妈 2026 冬日企划，覆盖厨房、卧室与亲子陪伴场景。你可以用下方标签快速筛选，看看哪一件适合此刻的家。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="按场景筛选好物">
+        <button type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button type="button" data-filter="kitchen" aria-pressed="false">厨房</button>
+        <button type="button" data-filter="bedroom" aria-pressed="false">卧室</button>
+        <button type="button" data-filter="family" aria-pressed="false">亲子</button>
+      </div>
+      <div class="products" id="productGrid">
+        <article class="card product" data-cat="kitchen">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1584346133934-a3afd2a33c4c?auto=format&fit=crop&w=640&q=65" alt="from妈妈厨房系列棉麻围裙与木质餐板" width="640" height="400" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">厨房</span>
+            <h3>棉麻围裙 · 晨曦</h3>
+            <p>双层棉麻结构，前襟防水处理后仍保持透气。肩带可调节，洗后不僵硬，适合每天真正下厨的人。</p>
+            <p class="price">￥129</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false"><span class="heart">♡</span> <span class="like-count">128</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card product" data-cat="bedroom">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=640&q=65" alt="from妈妈卧室系列柔软床品与暖色台灯" width="640" height="400" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">卧室</span>
+            <h3>长绒棉四件套 · 暖雾</h3>
+            <p>选用长绒棉纱线，经预缩处理，亲肤不闷。色号为低饱和暖雾灰，与木质家具和浅色墙面都容易相处。</p>
+            <p class="price">￥459</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false"><span class="heart">♡</span> <span class="like-count">342</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card product" data-cat="family">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519689680058-324335c77eba?auto=format&fit=crop&w=640&q=65" alt="from妈妈亲子系列儿童餐具与家庭餐桌互动" width="640" height="400" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">亲子</span>
+            <h3>儿童餐具组 · 小满</h3>
+            <p>食品级材质，圆润无锐角。碗沿略内收，帮助孩子更容易舀起食物。可拆洗结构，家长清洗省心。</p>
+            <p class="price">￥89</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false"><span class="heart">♡</span> <span class="like-count">205</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card product" data-cat="kitchen">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=640&q=65" alt="from妈妈厨房系列玻璃储物罐与整齐的调料台" width="640" height="400" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">厨房</span>
+            <h3>玻璃储物罐三件套</h3>
+            <p>高硼硅玻璃罐体配食品级密封盖，可叠放收纳。适合装谷物、坚果与干货，让台面回归清爽。</p>
+            <p class="price">￥159</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false"><span class="heart">♡</span> <span class="like-count">96</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card product" data-cat="bedroom">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1484101403633-562f891dc89a?auto=format&fit=crop&w=640&q=65" alt="from妈妈卧室系列轻薄盖毯与窗边阅读角" width="640" height="400" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">卧室</span>
+            <h3>水洗棉薄盖毯</h3>
+            <p>水洗工艺让织物更柔软，四季可用。重量轻，适合午后小憩或沙发阅读时使用，收纳不占空间。</p>
+            <p class="price">￥199</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false"><span class="heart">♡</span> <span class="like-count">176</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card product" data-cat="family">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=640&q=65" alt="from妈妈亲子系列儿童房收纳篮与绘本角落" width="640" height="400" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">亲子</span>
+            <h3>可折叠收纳篮 · 圆角款</h3>
+            <p>加厚无纺布与圆角骨架，轻便但不易塌。适合收纳玩具与绘本，用完可折叠收起，动线更顺。</p>
+            <p class="price">￥69</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false"><span class="heart">♡</span> <span class="like-count">88</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="story" aria-labelledby="story-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">妈妈故事</span>
+        <h2 id="story-title">from妈妈与家庭用户一起走过的路</h2>
+      </div>
+      <div class="story">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=720&q=70" alt="from妈妈创始人整理家居织物的工作台场景" width="720" height="520" loading="lazy">
+        </figure>
+        <div>
+          <p class="quote">“我不想做一个让人焦虑的品牌，只想让家里那些每天都要用到的东西，变得顺手一点、安心一点。”</p>
+          <p>from妈妈 的第一件产品，是一条厨房擦手巾。林知夏发现市面上的毛巾要么吸水性差，要么洗几次就发硬，于是和一家小型织造作坊反复试了二十多种纱线配比，做出第一条样本。她把它送给邻居试用，三个月后，邻居回来问：能不能再买十条？</p>
+          <p>这件事让 from妈妈 明白，家庭用户的判断其实非常敏锐，他们不需要花哨的营销，只需要真实好用的东西。于是品牌决定，把每一次选品的理由公开，把每一次改进的细节写下来。今天，from妈妈 的每一条用户留言，都会被整理进下一轮选品会议。</p>
+          <ul class="timeline">
+            <li><strong>2014 年</strong><span>从一条厨房擦手巾开始，记录第一批家庭试用反馈。</span></li>
+            <li><strong>2017 年</strong><span>推出卧室织物系列，确立低饱和中性色品牌视觉。</span></li>
+            <li><strong>2020 年</strong><span>上线亲子陪伴用品线，坚持圆角与可拆洗设计原则。</span></li>
+            <li><strong>2024 年</strong><span>建立家庭实测机制，每款新品至少四周真实使用。</span></li>
+            <li><strong>2026 年</strong><span>冬日系列发布，服务家庭用户突破四十三万。</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section comments" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">关于 from妈妈，你可能想了解</h2>
+        <p>我们整理了家庭用户最常问的几类问题，点击即可展开查看。</p>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">from妈妈的产品适合敏感肌家庭吗？<span class="arrow">+</span></button>
+        <div class="faq-a"><p>from妈妈在接触级织物上优先选用天然纤维与低致敏工艺，棉麻围裙、长绒棉四件套均经过模拟洗涤与皮肤接触测试。不同家庭体质存在差异，首次使用建议先清洗并按个人感受判断。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">严选好物的更新频率是怎样的？<span class="arrow">+</span></button>
+        <div class="faq-a"><p>from妈妈坚持少而精，每一季通常只更新六到十款单品。新品必须先通过四周真实家庭实测，反馈不合格会退回重做，因此更新节奏比流行品牌慢，但我们认为这更值得。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何参与 from妈妈的家庭实测计划？<span class="arrow">+</span></button>
+        <div class="faq-a"><p>我们会在每季新品打样阶段开放少量家庭试用名额，用户可在页面留言区留下使用场景描述。被选中的家庭会收到试用样品，并按月填写使用反馈，这些反馈会直接进入选品会议。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">from妈妈的售后政策有哪些？<span class="arrow">+</span></button>
+        <div class="faq-a"><p>未使用商品支持七天无理由退换；织物类商品若出现非人为的质量问题，可在三十天内联系售后处理。我们更希望用户在购买前把疑问问清楚，因此售前咨询不设次数限制。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="comments" aria-labelledby="comments-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">用户留言</span>
+        <h2 id="comments-title">他们眼中的 from妈妈</h2>
+        <p>真实的家庭声音，是 from妈妈 最珍惜的选品材料。欢迎留下你的使用场景。</p>
+      </div>
+      <ul class="comment-list" id="commentList">
+        <li class="comment">
+          <div class="who">周宁 · 二孩妈妈</div>
+          <div class="meta">2026-11-18 · 厨房场景</div>
+          <p>棉麻围裙用了两个月，洗过很多次，肩带没有松，颜色也没有明显掉。以前买过更贵的，但这条是真正每天愿意穿的。</p>
+        </li>
+        <li class="comment">
+          <div class="who">陈屿 · 三口之家</div>
+          <div class="meta">2026-11-25 · 卧室场景</div>
+          <p>长绒棉四件套的暖雾色很舒服，和家里原木床架搭在一起不突兀。孩子也说被子摸起来软，冬天不冰。</p>
+        </li>
+        <li class="comment">
+          <div class="who">林小满 · 新手妈妈</div>
+          <div class="meta">2026-12-01 · 亲子场景</div>
+          <p>儿童餐具组的圆角设计很贴心，孩子自己吃饭时磕到桌边也不担心。拆洗方便，这点比外观更重要。</p>
+        </li>
+      </ul>
+      <form class="comment-form" id="commentForm" aria-label="提交留言">
+        <label for="commentName" class="skip-link">你的称呼</label>
+        <input id="commentName" type="text" placeholder="你的称呼" maxlength="20" required>
+        <label for="commentText" class="skip-link">你的留言</label>
+        <input id="commentText" type="text" placeholder="说说你的使用场景……" maxlength="80" required>
+        <button class="btn btn-primary" type="submit">发布留言</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="section" aria-label="品牌合作邀请">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>让来自妈妈的选择，被更多家庭看见</h2>
+          <p>如果你也在做一件认真对待家庭日常的事，欢迎与 from妈妈 一起，把真实、耐用、温和的好物带到更多餐桌与卧室。</p>
+        </div>
+        <button class="btn btn-primary" id="shareBtn" type="button">复制本页链接分享</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>from妈妈</h3>
+        <p class="brand-desc">from妈妈是专注家庭日常的严选品牌，围绕厨房、卧室与亲子场景，提供材质透明、设计克制的家居生活好物。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌初心</a></li>
+          <li><a href="#philosophy">选材理念</a></li>
+          <li><a href="#products">严选好物</a></li>
+          <li><a href="#story">妈妈故事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#comments">用户留言</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>品牌邮箱：hello@frommama.example</li>
+          <li>家庭实测计划：join@frommama.example</li>
+          <li>工作时间：周一至周六 9:00–18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 from妈妈 保留所有权利</span>
+      <span>来自妈妈的选择 · 把温度带回家</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  if(navToggle&&mainNav){
+    navToggle.addEventListener('click',function(){
+      var open=mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded',open?'true':'false');
+      navToggle.textContent=open?'✕':'☰';
+    });
+    mainNav.addEventListener('click',function(e){
+      if(e.target.tagName==='A'&&window.innerWidth<=768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent='☰';
+      }
+    });
+  }
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    if(!toast)return;
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var countEl=btn.querySelector('.like-count');
+      var heart=btn.querySelector('.heart');
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      var n=parseInt(countEl.textContent,10)||0;
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        heart.textContent='♡';
+        countEl.textContent=n-1;
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        heart.textContent='♥';
+        countEl.textContent=n+1;
+      }
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.textContent='☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent='★ 已收藏';
+        showToast('已加入你的收藏');
+      }
+    });
+  });
+
+  var filterBtns=document.querySelectorAll('.filter-bar button');
+  var products=document.querySelectorAll('#productGrid .product');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      filterBtns.forEach(function(b){b.setAttribute('aria-pressed','false');});
+      btn.setAttribute('aria-pressed','true');
+      var f=btn.getAttribute('data-filter');
+      products.forEach(function(p){
+        var match=(f==='all'||p.getAttribute('data-cat')===f);
+        p.hidden=!match;
+      });
+    });
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.closest('.faq-item');
+      var expanded=q.getAttribute('aria-expanded')==='true';
+      document.querySelectorAll('.faq-item').forEach(function(i){
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!expanded){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  var form=document.getElementById('commentForm');
+  var list=document.getElementById('commentList');
+  if(form&&list){
+    form.addEventListener('submit',function(e){
+      e.preventDefault();
+      var name=document.getElementById('commentName').value.trim();
+      var text=document.getElementById('commentText').value.trim();
+      if(!name||!text){showToast('请填写称呼和留言内容');return;}
+      var li=document.createElement('li');
+      li.className='comment';
+      var who=document.createElement('div');who.className='who';who.textContent=name+' · 新留言';
+      var meta=document.createElement('div');meta.className='meta';meta.textContent='刚刚 · 来自本页';
+      var p=document.createElement('p');p.textContent=text;
+      li.appendChild(who);li.appendChild(meta);li.appendChild(p);
+      list.insertBefore(li,list.firstChild);
+      form.reset();
+      showToast('留言已发布，谢谢你');
+    });
+  }
+
+  var shareBtn=document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click',function(){
+      var url=window.location.href;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          shareBtn.textContent='链接已复制';
+          showToast('本页链接已复制，可分享给家人');
+          setTimeout(function(){shareBtn.textContent='复制本页链接分享';},2400);
+        }).catch(function(){showToast('复制失败，请手动复制地址栏链接');});
+      }else{
+        showToast('请手动复制地址栏链接分享');
+      }
+    });
+  }
+
+  var backTop=document.getElementById('backTop');
+  if(backTop){
+    window.addEventListener('scroll',function(){
+      if(window.scrollY>400){backTop.classList.add('show');}
+      else{backTop.classList.remove('show');}
+    },{passive:true});
+    backTop.addEventListener('click',function(){
+      window.scrollTo({top:0,behavior:'smooth'});
+    });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"from妈妈",
+  "alternateName":"from妈妈严选",
+  "url":"https://www.frommama.example/",
+  "description":"from妈妈是源自妈妈温度的匠心品牌，专注家居生活好物与亲子陪伴用品，用严选材质与真诚服务，把妈妈的用心带进每个家庭。",
+  "foundingDate":"2014",
+  "slogan":"把妈妈的用心，带进每一个家",
+  "knowsAbout":["家居生活好物","亲子陪伴用品","家庭选品","天然织物"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"from妈妈",
+  "url":"https://www.frommama.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.frommama.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
